@@ -1,7 +1,7 @@
 import time
 
 def binarySearch(arr, x):
-    i = 0
+    i = 1
     j = len(arr) - 1
     total_probe = 0
     while i <= j:

@@ -30,11 +30,11 @@ if __name__ == '__main__':
         dicari_q = 17
     
         start_p = time.perf_counter()
-        result_p = interpolationSearch(arr_p, 0, len_p, dicari_p)
+        result_p = interpolationSearch(arr_p, 1, len_p, dicari_p)
         end_p = time.perf_counter()
 
         start_q = time.perf_counter()
-        result_q = interpolationSearch(arr_q, 0, len_q, dicari_q)
+        result_q = interpolationSearch(arr_q, 1, len_q, dicari_q)
         end_q = time.perf_counter()
 
         length_p = (end_p - start_p) * 1000   
